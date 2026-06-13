@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "on-tertiary-fixed-variant": "#514706",
+                  "on-primary-fixed": "#002114",
+                  "surface-container-high": "#e7e9e5",
+                  "secondary-container": "#cce6d0",
+                  "surface-variant": "#e1e3df",
+                  "background": "#f8faf6",
+                  "on-secondary-fixed": "#092012",
+                  "on-surface": "#191c1a",
+                  "surface-tint": "#2c694e",
+                  "secondary": "#4c6452",
+                  "on-tertiary-fixed": "#211c00",
+                  "on-primary-container": "#a8e7c5",
+                  "secondary-fixed": "#cee9d3",
+                  "on-tertiary-container": "#494000",
+                  "tertiary": "#6a5f1e",
+                  "on-primary-fixed-variant": "#0e5138",
+                  "surface-container-low": "#f2f4f0",
+                  "on-secondary": "#ffffff",
+                  "inverse-on-surface": "#eff1ed",
+                  "surface-dim": "#d8dbd7",
+                  "error": "#ba1a1a",
+                  "tertiary-fixed": "#f3e394",
+                  "outline": "#707973",
+                  "on-surface-variant": "#404943",
+                  "error-container": "#ffdad6",
+                  "surface-container-highest": "#e1e3df",
+                  "inverse-primary": "#95d4b3",
+                  "outline-variant": "#bfc9c1",
+                  "on-primary": "#ffffff",
+                  "tertiary-fixed-dim": "#d6c77b",
+                  "tertiary-container": "#baac63",
+                  "surface-container-lowest": "#ffffff",
+                  "surface-bright": "#f8faf6",
+                  "on-secondary-container": "#506856",
+                  "surface": "#f8faf6",
+                  "on-error": "#ffffff",
+                  "primary-fixed": "#b1f0ce",
+                  "secondary-fixed-dim": "#b3cdb7",
+                  "primary-container": "#2d6a4f",
+                  "on-error-container": "#93000a",
+                  "on-tertiary": "#ffffff",
+                  "on-background": "#191c1a",
+                  "on-secondary-fixed-variant": "#354c3b",
+                  "primary": "#0f5238",
+                  "inverse-surface": "#2e312f",
+                  "surface-container": "#eceeeb",
+                  "primary-fixed-dim": "#95d4b3"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "margin-desktop": "64px",
+                  "unit": "8px",
+                  "stack-sm": "12px",
+                  "gutter": "24px",
+                  "container-max": "1200px",
+                  "stack-md": "24px",
+                  "margin-mobile": "20px",
+                  "stack-lg": "48px"
+          },
+          "fontFamily": {
+                  "label-sm": ["Public Sans"],
+                  "headline-md": ["Public Sans"],
+                  "body-lg": ["Public Sans"],
+                  "label-md": ["Public Sans"],
+                  "headline-sm": ["Public Sans"],
+                  "display-lg-mobile": ["Public Sans"],
+                  "display-lg": ["Public Sans"],
+                  "body-md": ["Public Sans"]
+          },
+          "fontSize": {
+                  "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                  "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                  "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                  "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                  "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                  "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                  "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                  "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    body {
+      background-color: #f8faf6;
+    }
+    .subtle-shadow {
+      box-shadow: 0 4px 20px -2px rgba(45, 106, 79, 0.08);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen text-on-surface flex flex-col font-body-md text-body-md">
+<!-- TopAppBar -->
+<header class="bg-surface sticky top-0 z-50 flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16 w-full shadow-sm">
+<div class="flex items-center gap-4">
+<button onclick="window.location.href='index.html'" class="active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary tracking-tight">EduWell</h1>
+</div>
+<div class="hidden md:flex gap-6">
+<nav class="flex gap-6">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-primary transition-colors font-bold" href="science.html">Science</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="guide.html">Guide</a>
+</nav>
+</div>
+</header>
+<main class="flex-grow flex flex-col items-center px-margin-mobile md:px-margin-desktop py-stack-lg max-w-container-max mx-auto w-full">
+<!-- Intro Hero Section -->
+<section class="w-full text-center mb-stack-lg animate-fade-in">
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4">The Science of Focus</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+        Your brain isn't broken, it's just overloaded. Understanding the "Why" is the first step to unlocking your academic potential.
+      </p>
+</section>
+<!-- Comparison Grid (Bento Style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter w-full">
+<!-- Stressed Brain Card -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-highest subtle-shadow p-stack-md flex flex-col gap-stack-sm border border-outline-variant/30">
+<div class="flex items-center justify-between mb-2">
+<span class="bg-error-container text-on-error-container px-3 py-1 rounded-full font-label-sm text-label-sm">The Blocked State</span>
+<span class="material-symbols-outlined text-error" data-icon="bolt">bolt</span>
+</div>
+<div class="relative h-64 w-full rounded-lg overflow-hidden bg-surface-dim flex items-center justify-center">
+<!-- Representational Graphic: Fragmented/High Noise -->
+<div class="absolute inset-0 opacity-20 overflow-hidden">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[200%] h-[200%] bg-[radial-gradient(circle,theme(colors.error)_1px,transparent_1px)] [background-size:20px_20px] rotate-12"></div>
+</div>
+<div class="z-10 text-center px-4">
+<span class="material-symbols-outlined text-[80px] text-on-surface-variant/40 mb-4" data-icon="cloud_off" style="font-variation-settings: 'wght' 200;">cloud_off</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Stressed Brain</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Cortisol levels are high. Information cannot pass into long-term memory.</p>
+</div>
+</div>
+<div class="space-y-3 mt-4">
+<div class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low border border-error/10">
+<span class="material-symbols-outlined text-error text-[20px]" data-icon="block">block</span>
+<p class="font-body-md text-body-md text-on-surface-variant"><strong class="text-on-surface">Cognitive Tunneling:</strong> Your focus narrows only to the immediate threat (anxiety), ignoring the study material.</p>
+</div>
+<div class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low border border-error/10">
+<span class="material-symbols-outlined text-error text-[20px]" data-icon="sync_problem">sync_problem</span>
+<p class="font-body-md text-body-md text-on-surface-variant"><strong class="text-on-surface">Memory Block:</strong> The hippocampus is inhibited. You "read" the page but nothing sticks.</p>
+</div>
+</div>
+</div>
+<!-- Calm Brain Card -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-lowest subtle-shadow p-stack-md flex flex-col gap-stack-sm border border-primary/20">
+<div class="flex items-center justify-between mb-2">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm">The Ready State</span>
+<span class="material-symbols-outlined text-primary" data-icon="verified">verified</span>
+</div>
+<div class="relative h-64 w-full rounded-lg overflow-hidden bg-primary-fixed/30 flex items-center justify-center">
+<!-- Representational Graphic: Flow/Clarity -->
+<div class="absolute inset-0 opacity-10 overflow-hidden">
+<div class="absolute inset-0 bg-[linear-gradient(45deg,theme(colors.primary)_1px,transparent_1px)] [background-size:40px_40px]"></div>
+</div>
+<div class="z-10 text-center px-4">
+<span class="material-symbols-outlined text-[80px] text-primary/60 mb-4" data-icon="psychology" style="font-variation-settings: 'wght' 200;">psychology</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Calm Brain</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Para-sympathetic activation. High neuroplasticity for learning.</p>
+</div>
+</div>
+<div class="space-y-3 mt-4">
+<div class="flex items-start gap-3 p-3 rounded-lg bg-secondary-container/20 border border-primary/10">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="auto_awesome">auto_awesome</span>
+<p class="font-body-md text-body-md text-on-surface-variant"><strong class="text-on-surface">Flow State:</strong> Dopamine and serotonin levels are balanced, allowing for deep concentration and "Flow."</p>
+</div>
+<div class="flex items-start gap-3 p-3 rounded-lg bg-secondary-container/20 border border-primary/10">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="psychology_alt">psychology_alt</span>
+<p class="font-body-md text-body-md text-on-surface-variant"><strong class="text-on-surface">Synthesis:</strong> Your prefrontal cortex can connect new data to old ideas with 40% more efficiency.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- The Shift Section -->
+<section class="w-full mt-stack-lg glass-card rounded-2xl p-stack-md border border-outline-variant/20 flex flex-col md:flex-row items-center gap-8 subtle-shadow">
+<div class="flex-shrink-0 w-24 h-24 bg-tertiary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-container text-[48px]" data-icon="eco">eco</span>
+</div>
+<div class="flex-grow">
+<h4 class="font-headline-sm text-headline-sm text-tertiary mb-2">The First Step: Shifting</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          You cannot force a stressed brain to learn. Shifting out of anxiety via deep breathing or a 2-minute "Reflect" session isn't a distraction—it is the <span class="font-bold text-primary">required first step</span> to making your study session count.
+        </p>
+</div>
+<button class="w-full md:w-auto px-6 py-3 bg-primary text-on-primary rounded-full font-label-md text-label-md active:scale-95 transition-all shadow-md">
+        Start My Shift
+      </button>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-4 pb-safe bg-surface-container-lowest shadow-[0_-4px_12px_rgba(45,106,79,0.08)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 active:scale-90 transition-all duration-200" href="index.html">
+<span class="material-symbols-outlined" data-icon="center_focus_strong">center_focus_strong</span>
+<span class="font-label-sm text-label-sm">Focus</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-tertiary-container text-on-tertiary-container rounded-full px-5 py-1 active:scale-90 transition-all duration-200" href="science.html">
+<span class="material-symbols-outlined" data-icon="self_care">self_care</span>
+<span class="font-label-sm text-label-sm">Reflect</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant opacity-70 active:scale-90 transition-all duration-200" href="guide.html">
+<span class="material-symbols-outlined" data-icon="Park">park</span>
+<span class="font-label-sm text-label-sm">Grow</span>
+</a>
+</nav>
+<!-- Desktop Padding for Nav -->
+<div class="h-20 md:hidden"></div>
+<script>
+    // Subtle parallax or interaction effects could be added here
+    document.addEventListener('mousemove', (e) => {
+        const moveX = (e.clientX - window.innerWidth / 2) / 50;
+        const moveY = (e.clientY - window.innerHeight / 2) / 50;
+        // Optional subtle background shift or hover highlight
+    });
+  </script>
+</body></html>

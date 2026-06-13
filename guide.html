@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed-variant": "#514706",
+            "on-primary-fixed": "#002114",
+            "surface-container-high": "#e7e9e5",
+            "secondary-container": "#cce6d0",
+            "surface-variant": "#e1e3df",
+            "background": "#f8faf6",
+            "on-secondary-fixed": "#092012",
+            "on-surface": "#191c1a",
+            "surface-tint": "#2c694e",
+            "secondary": "#4c6452",
+            "on-tertiary-fixed": "#211c00",
+            "on-primary-container": "#a8e7c5",
+            "secondary-fixed": "#cee9d3",
+            "on-tertiary-container": "#494000",
+            "tertiary": "#6a5f1e",
+            "on-primary-fixed-variant": "#0e5138",
+            "surface-container-low": "#f2f4f0",
+            "on-secondary": "#ffffff",
+            "inverse-on-surface": "#eff1ed",
+            "surface-dim": "#d8dbd7",
+            "error": "#ba1a1a",
+            "tertiary-fixed": "#f3e394",
+            "outline": "#707973",
+            "on-surface-variant": "#404943",
+            "error-container": "#ffdad6",
+            "surface-container-highest": "#e1e3df",
+            "inverse-primary": "#95d4b3",
+            "outline-variant": "#bfc9c1",
+            "on-primary": "#ffffff",
+            "tertiary-fixed-dim": "#d6c77b",
+            "tertiary-container": "#baac63",
+            "surface-container-lowest": "#ffffff",
+            "surface-bright": "#f8faf6",
+            "on-secondary-container": "#506856",
+            "surface": "#f8faf6",
+            "on-error": "#ffffff",
+            "primary-fixed": "#b1f0ce",
+            "secondary-fixed-dim": "#b3cdb7",
+            "primary-container": "#2d6a4f",
+            "on-error-container": "#93000a",
+            "on-tertiary": "#ffffff",
+            "on-background": "#191c1a",
+            "on-secondary-fixed-variant": "#354c3b",
+            "primary": "#0f5238",
+            "inverse-surface": "#2e312f",
+            "surface-container": "#eceeeb",
+            "primary-fixed-dim": "#95d4b3"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-desktop": "64px",
+            "unit": "8px",
+            "stack-sm": "12px",
+            "gutter": "24px",
+            "container-max": "1200px",
+            "stack-md": "24px",
+            "margin-mobile": "20px",
+            "stack-lg": "48px"
+          },
+          "fontFamily": {
+            "label-sm": ["Public Sans"],
+            "headline-md": ["Public Sans"],
+            "body-lg": ["Public Sans"],
+            "label-md": ["Public Sans"],
+            "headline-sm": ["Public Sans"],
+            "display-lg-mobile": ["Public Sans"],
+            "display-lg": ["Public Sans"],
+            "body-md": ["Public Sans"]
+          },
+          "fontSize": {
+            "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+            "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+            "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+            "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      background-color: #f8faf6;
+      color: #191c1a;
+      -webkit-font-smoothing: antialiased;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-body-md text-body-md overflow-x-hidden">
+<!-- Top Navigation Shell -->
+<header class="bg-surface-bright dark:bg-surface-dim shadow-sm w-full sticky top-0 z-50 flex items-center justify-between px-margin-mobile md:px-margin-desktop h-16">
+<div class="flex items-center gap-4">
+<button onclick="window.location.href='index.html'" class="hover:bg-surface-container-high dark:hover:bg-surface-container-lowest transition-colors p-2 rounded-full active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim tracking-tight">EduWell</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors" href="science.html">Science</a>
+<a class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim transition-colors font-bold" href="guide.html">Guide</a>
+</nav>
+</header>
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg relative">
+<!-- Hero Introduction Section -->
+<section class="mb-stack-lg text-center md:text-left max-w-3xl">
+<span class="inline-block px-4 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md mb-4">The EEC Technique</span>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-background mb-6">Master Your Focus with Calm</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+        The Eye-position, Exhale, Curiosity (EEC) method is a scientifically-backed transition ritual designed to lower academic anxiety and prime your brain for deep cognitive work.
+      </p>
+</section>
+<!-- Steps Section: Bento Grid Hybrid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mb-stack-lg">
+<!-- Step 1: Eye-position -->
+<div class="glass-card p-stack-md rounded-xl shadow-[0_4px_12px_rgba(45,106,79,0.06)] flex flex-col items-start hover:shadow-lg transition-all duration-300">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-primary-container">visibility</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">1. Eye-position</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
+          Softly focus your gaze on a point slightly below eye level. Allowing your peripheral vision to expand signals the nervous system to shift from "threat-mode" to "learning-mode."
+        </p>
+<div class="mt-6 w-full h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-1/3"></div>
+</div>
+</div>
+<!-- Step 2: Exhale -->
+<div class="glass-card p-stack-md rounded-xl shadow-[0_4px_12px_rgba(45,106,79,0.06)] flex flex-col items-start hover:shadow-lg transition-all duration-300">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-tertiary-container">air</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">2. Exhale</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
+          Take a deep breath and make your exhale twice as long as your inhale. This physiological sigh activates the vagus nerve, instantly lowering your heart rate and cortisol levels.
+        </p>
+<div class="mt-6 w-full h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-2/3"></div>
+</div>
+</div>
+<!-- Step 3: Curiosity -->
+<div class="glass-card p-stack-md rounded-xl shadow-[0_4px_12px_rgba(45,106,79,0.06)] flex flex-col items-start hover:shadow-lg transition-all duration-300">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-secondary-container">psychology</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3">3. Curiosity</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-grow">
+          Shift from "I have to do this" to "I wonder what I will discover." Cultivating a mindset of curiosity reduces the friction of starting difficult academic tasks.
+        </p>
+<div class="mt-6 w-full h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-full"></div>
+</div>
+</div>
+</div>
+<!-- Practice Section / Visual Reinforcement -->
+<section class="relative rounded-2xl overflow-hidden mb-stack-lg h-[400px] flex items-center justify-center">
+<div class="absolute inset-0 bg-primary-container/20 z-0">
+
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 text-center max-w-xl px-margin-mobile">
+<h4 class="font-headline-md text-headline-md text-primary mb-4">Ready to find your flow?</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+          Join thousands of students using the EEC technique to transform their study sessions from stressful to restorative.
+        </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="px-8 py-4 bg-primary text-on-primary rounded-full font-label-md text-label-md hover:shadow-lg hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+            Practice Now
+          </button>
+<button class="px-8 py-4 border-2 border-secondary text-secondary rounded-full font-label-md text-label-md hover:bg-secondary-container/20 active:scale-95 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">headphones</span>
+            Guided Audio
+          </button>
+</div>
+</div>
+</section>
+<!-- Support Content -->
+<div class="flex flex-col md:flex-row gap-gutter">
+<div class="flex-1 glass-card p-6 rounded-xl flex items-start gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">lightbulb</span>
+<div>
+<h5 class="font-label-md text-label-md text-on-surface mb-1">Pro Tip</h5>
+<p class="text-sm text-on-surface-variant">Perform the EEC ritual specifically during the "liminal space"—the 5 minutes between closing your social apps and opening your textbook.</p>
+</div>
+</div>
+<div class="flex-1 glass-card p-6 rounded-xl flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary text-4xl">schedule</span>
+<div>
+<h5 class="font-label-md text-label-md text-on-surface mb-1">When to use</h5>
+<p class="text-sm text-on-surface-variant">Ideally used before exams, deep writing sessions, or when transitioning between high-intensity classes.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Shell (Mobile Only) -->
+<footer class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-4 pb-safe bg-surface-container-lowest dark:bg-surface-container-low shadow-[0_-4px_12px_rgba(45,106,79,0.08)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant opacity-70 hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-all p-2 rounded-lg" href="index.html">
+<span class="material-symbols-outlined">center_focus_strong</span>
+<span class="font-label-sm text-label-sm">Focus</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant opacity-70 hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-all p-2 rounded-lg" href="science.html">
+<span class="material-symbols-outlined">self_care</span>
+<span class="font-label-sm text-label-sm">Reflect</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-tertiary-container dark:bg-tertiary text-on-tertiary-container dark:text-on-tertiary rounded-full px-5 py-1 active:scale-90 transition-all duration-200" href="guide.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">park</span>
+<span class="font-label-sm text-label-sm">Grow</span>
+</a>
+</footer>
+<!-- FAB Overlay for Contextual Action (Suppressed on detail pages as per mandate, but shown here for primary intent check if it were home) -->
+<!-- Note: FAB is suppressed here as per instructions for "Details/Instructional" screens -->
+<script>
+    // Micro-interactions for buttons
+    document.querySelectorAll('button').forEach(button => {
+      button.addEventListener('mousedown', () => {
+        button.style.transform = 'scale(0.95)';
+      });
+      button.addEventListener('mouseup', () => {
+        button.style.transform = 'scale(1)';
+      });
+      button.addEventListener('mouseleave', () => {
+        button.style.transform = 'scale(1)';
+      });
+    });
+
+    // Simple scroll animation for cards
+    const observerOptions = {
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('opacity-100', 'translate-y-0');
+          entry.target.classList.remove('opacity-0', 'translate-y-8');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.glass-card').forEach(card => {
+      card.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+      observer.observe(card);
+    });
+  </script>
+</body></html>

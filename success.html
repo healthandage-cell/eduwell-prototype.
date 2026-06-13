@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Payment Successful | IDUN Guardian</title>
+  <!-- Material Symbols -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <!-- Fonts: Public Sans -->
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface": "#f8faf6",
+            "on-surface": "#191c1a",
+            "primary": "#0f5238",
+            "primary-container": "#2d6a4f",
+            "on-primary-container": "#a8e7c5",
+            "secondary-container": "#cce6d0",
+            "on-secondary-container": "#506856",
+            "outline-variant": "#bfc9c1",
+            "background": "#f8faf6"
+          },
+          "fontFamily": {
+            "sans": ["Public Sans", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-sans antialiased min-h-screen flex items-center justify-center p-4">
+  <div class="max-w-md w-full bg-white rounded-3xl p-8 border border-outline-variant/30 shadow-lg text-center flex flex-col items-center gap-6">
+    <!-- Success Icon / Animation Wrapper -->
+    <div class="w-20 h-20 bg-secondary-container/50 text-primary rounded-full flex items-center justify-center animate-bounce">
+      <span class="material-symbols-outlined text-5xl" style="font-variation-settings: 'FILL' 1, 'wght' 600;">check_circle</span>
+    </div>
+
+    <!-- Header Text -->
+    <div>
+      <h1 class="text-3xl font-bold text-primary tracking-tight">Order Confirmed!</h1>
+      <p class="text-on-surface-variant mt-2 text-sm">
+        Thank you for accessing the IDUN Guardian 4 Presale. Your hardware is secured.
+      </p>
+    </div>
+
+    <!-- Order Details / Summary Card -->
+    <div class="w-full bg-surface rounded-2xl p-5 border border-outline-variant/20 text-left flex flex-col gap-3">
+      <div class="flex justify-between items-center text-xs font-semibold text-on-surface-variant uppercase tracking-wider border-b border-outline-variant/20 pb-2">
+        <span>Item Configuration</span>
+        <span>Status</span>
+      </div>
+      <div class="flex justify-between items-center text-sm font-medium">
+        <span>IDUN Guardian 4 Earbuds</span>
+        <span class="text-primary font-bold">Secured</span>
+      </div>
+      <div class="text-xs text-on-surface-variant" id="details-view">
+        Standard Presale Package includes dry EEG sensors, IMU, and cloud platform access.
+      </div>
+      <div class="border-t border-outline-variant/20 pt-3 flex justify-between items-center">
+        <span class="text-xs font-semibold text-on-surface-variant">Transaction reference</span>
+        <span class="text-xs font-mono bg-surface-container px-2 py-0.5 rounded text-on-surface-variant" id="session-id">Loading...</span>
+      </div>
+    </div>
+
+    <!-- Actions -->
+    <div class="w-full flex flex-col gap-3">
+      <a href="/index.html" class="w-full py-3.5 rounded-full bg-primary-container text-on-primary-container font-semibold shadow hover:bg-primary-container/90 transition-all text-center text-sm block">
+        Return to Landing Page
+      </a>
+      <a href="https://docs.idunguardian.com/" target="_blank" class="text-xs font-semibold text-primary hover:text-primary-container hover:underline transition-all">
+        Access Developer Documentation
+      </a>
+    </div>
+  </div>
+
+  <script>
+    // Extract session ID from URL to show order reference
+    const urlParams = new URLSearchParams(window.location.search);
+    const sessionId = urlParams.get('session_id');
+    if (sessionId) {
+      document.getElementById('session-id').innerText = sessionId.substring(0, 16) + '...';
+    } else {
+      document.getElementById('session-id').innerText = 'N/A';
+    }
+  </script>
+</body>
+</html>
